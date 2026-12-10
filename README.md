@@ -5,7 +5,7 @@ AI-powered readiness and employability platform
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aesthetic Career Guidance Platform</title>
+    <title>Career Guidance Platform</title>
     <style>
         :root {
             --bg-beige: #F5F2EB;
